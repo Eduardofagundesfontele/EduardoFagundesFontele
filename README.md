@@ -37,8 +37,4 @@ Backend developer building systems with Java and Spring Boot. I like taking a pr
 **Testing:** JUnit 5 · Mockito · MockMvc
 **Tools:** Git · GitHub Actions · Gradle · IntelliJ IDEA
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Eduardofagundesfontele&theme=tokyo-night&hide_border=true" width="100%" />
-
 </div>
